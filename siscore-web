@@ -1,0 +1,172 @@
+---
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SISCORE - Página Oficial</title>
+  <style>
+    body { margin:0; font-family: 'Arial', sans-serif; background:#f9f9f9; }
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 20px 40px;
+      text-align:center;
+    }
+    header h1 { margin:0; font-size:32px; }
+    header p { margin:0; font-size:16px; font-style:italic; }
+    nav {
+      background-color: #e6e6e6;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      margin: 0 20px;
+      text-decoration: none;
+      color: #003366;
+      font-weight: bold;
+      font-size: 16px;
+    }
+    nav a:hover { color: #4A90E2; }
+    section { padding:60px 20px; max-width:1000px; margin:auto; }
+    h2 { color:#003366; font-size:32px; margin-bottom:30px; }
+    footer {
+      background:#003366;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+    .card {
+      background:#ffffff;
+      padding:20px;
+      border-radius:8px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+      margin-bottom:20px;
+    }
+    .card img { width:100%; border-radius:8px; border:2px solid #003366; }
+    form input, form textarea {
+      width:100%; padding:10px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc;
+    }
+    form button {
+      background:#003366; color:white; padding:12px 25px; border:none; border-radius:5px; cursor:pointer;
+    }
+    form button:hover { background:#4A90E2; }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>SISCORE</h1>
+    <p>Institucionalidad, Identidad y Comunidad</p>
+  </header>
+
+  <!-- Menú -->
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#quienes">Quiénes Somos</a>
+    <a href="#uniformes">Uniformes</a>
+    <a href="#programas">Programas</a>
+    <a href="#noticias">Noticias</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- Banner -->
+  <section id="inicio" style="background:url('banner.jpg') no-repeat center center; background-size:cover; color:white; text-align:center; padding:120px 20px;">
+    <h2>Bienvenidos a SISCORE</h2>
+    <p>Formando comunidad con valores y excelencia</p>
+    <a href="#quienes" style="background:#003366; color:white; padding:15px 30px; text-decoration:none; font-weight:bold; border-radius:5px;">Conócenos</a>
+  </section>
+
+  <!-- Quiénes Somos -->
+  <section id="quienes">
+    <h2>Quiénes Somos</h2>
+    <div style="display:flex; gap:40px; flex-wrap:wrap; justify-content:center;">
+      <div class="card" style="flex:1; min-width:300px;">
+        <h3 style="color:#003366;">Nuestra Misión</h3>
+        <p>Formar una comunidad educativa sólida, promoviendo valores y fortaleciendo la identidad institucional.</p>
+      </div>
+      <div class="card" style="flex:1; min-width:300px;">
+        <h3 style="color:#003366;">Nuestra Visión</h3>
+        <p>Ser referente en educación y desarrollo institucional, con impacto positivo en la sociedad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Uniformes -->
+  <section id="uniformes">
+    <h2>Nuestros Uniformes</h2>
+    <div style="display:flex; gap:40px; flex-wrap:wrap; justify-content:center;">
+      <div class="card" style="flex:1; min-width:250px;">
+        <img src="uniforme_diario.jpg" alt="Uniforme Diario">
+        <h3 style="color:#003366;">Uniforme Diario</h3>
+        <p>Combinación oficial para uso cotidiano.</p>
+      </div>
+      <div class="card" style="flex:1; min-width:250px;">
+        <img src="uniforme_deportivo.jpg" alt="Uniforme Deportivo">
+        <h3 style="color:#003366;">Uniforme Deportivo</h3>
+        <p>Combinación oficial para actividades físicas y deportivas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programas -->
+  <section id="programas">
+    <h2>Nuestros Programas</h2>
+    <div style="display:flex; gap:40px; flex-wrap:wrap; justify-content:center;">
+      <div class="card" style="flex:1; min-width:250px;">
+        <img src="icono_educacion.png" alt="Educación Integral" style="width:60px;">
+        <h3 style="color:#003366;">Educación Integral</h3>
+        <p>Formación académica completa que potencia las capacidades de nuestros estudiantes.</p>
+      </div>
+      <div class="card" style="flex:1; min-width:250px;">
+        <img src="icono_cultura.png" alt="Actividades Culturales" style="width:60px;">
+        <h3 style="color:#003366;">Actividades Culturales</h3>
+        <p>Eventos y proyectos que fortalecen la identidad y la creatividad de la comunidad.</p>
+      </div>
+      <div class="card" style="flex:1; min-width:250px;">
+        <img src="icono_valores.png" alt="Formación en Valores" style="width:60px;">
+        <h3 style="color:#003366;">Formación en Valores</h3>
+        <p>Promoción de principios éticos y sociales que guían la vida institucional.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Noticias -->
+  <section id="noticias">
+    <h2>Noticias y Eventos</h2>
+    <div style="display:flex; gap:40px; flex-wrap:wrap; justify-content:center;">
+      <div class="card" style="flex:1; min-width:300px;">
+        <img src="feria_ciencias.jpg" alt="Feria de Ciencias">
+        <h3 style="color:#003366;">Feria de Ciencias 2026</h3>
+        <p style="color:#555;">15 Marzo 2026</p>
+        <p>Estudiantes presentaron proyectos innovadores en la feria anual de ciencias.</p>
+        <a href="#" style="background:#003366; color:white; padding:10px 20px; text-decoration:none; border-radius:5px;">Leer más</a>
+      </div>
+      <div class="card" style="flex:1; min-width:300px;">
+        <img src="dia_familia.jpg" alt="Día de la Familia SISCORE">
+        <h3 style="color:#003366;">Día de la Familia SISCORE</h3>
+        <p style="color:#555;">05 Diciembre 2025</p>
+        <p>Una jornada de integración y actividades recreativas para toda la comunidad educativa.</p>
+        <a href="#" style="background:#003366; color:white; padding:10px 20px; text-decoration:none; border-radius:5px;">Leer más</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <div style="display:flex; gap:40px; flex-wrap:wrap; justify-content:center;">
+      <div style="flex:1; min-width:300px; text-align:left;">
+        <p><strong>Teléfono:</strong> (809) XXX-XXXX</p>
+        <p><strong>Correo:</strong> contacto@siscore.edu</p>
+        <p><strong>Dirección:</strong> Santo Domingo, República Dominicana</p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/1809XXXXXXX" style="color:#25D366; font-weight:bold;">Escríbenos aquí</a></p>
+      </div>
+      <div style="flex:1; min-width:300px; background:#f2f2f2; padding:30px; border-radius:8px;">
+        <form>
+          <input type="text" placeholder="Nombre completo" required
